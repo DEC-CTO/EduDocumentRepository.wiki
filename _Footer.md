@@ -14,6 +14,6 @@ Development에서 Create a branch 클릭 > BranchName 생성 > Create branch 클
 
 복사하라고 뜹니다. 복사해주세요. 아직 커멘드 라인에 붙여넣진 않겠습니다.
 git fetch origin
-git checkout 1-one
+git checkout 프로젝트 이름
 
 #############################
